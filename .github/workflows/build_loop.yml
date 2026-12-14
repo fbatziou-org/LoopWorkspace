@@ -248,6 +248,7 @@ jobs:
           2hlollipop \
           meal_week \
           profiles \
+          remote_window \
           basal_lock \
           remote_carb_edit \
           negative_insulin
